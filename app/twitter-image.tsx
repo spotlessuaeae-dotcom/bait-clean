@@ -3,6 +3,8 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
+import { siteConfig } from "@/lib/site";
+
 export const alt = "Bait Clean — Premium Home Cleaning in Sharjah & Ajman";
 export const size = {
   width: 1200,
@@ -148,7 +150,7 @@ export default async function Image() {
                 color: "rgba(245, 242, 234, 0.75)",
               }}
             >
-+0547590840
+{siteConfig.phoneNumber}
             </span>
           </div>
         </div>

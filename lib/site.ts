@@ -1,11 +1,10 @@
 export const siteConfig = {
   name: "Bait Clean",
   serviceArea: "Sharjah · Ajman",
-  phoneNumber: "+0547590840",
+  phoneNumber: "0547590840",
   whatsappNumber: "0547590840",
   operatingHours: "Monday–Saturday, 8:00 AM – 4:00 PM",
   email: "baitclean.uae@gmail.com",
-  whatsappMessage: "Hello Bait Clean, I'd like to request a quote for home cleaning.",
 } as const;
 
 export const navLinks = [
@@ -15,6 +14,4 @@ export const navLinks = [
   { label: "Contact", href: "/contact" },
 ] as const;
 
-export const whatsappHref = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
-  siteConfig.whatsappMessage,
-)}`;
+export const whatsappHref = `https://wa.me/${siteConfig.whatsappNumber}`;
