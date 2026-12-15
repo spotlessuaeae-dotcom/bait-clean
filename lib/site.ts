@@ -1,8 +1,9 @@
 export const siteConfig = {
   name: "Bait Clean",
   serviceArea: "Sharjah · Ajman",
-  phoneNumber: "0547590840",
-  whatsappNumber: "0547590840",
+  phoneNumber: "+971547590840",
+  phoneDisplayNumber: "+971 54 759 0840",
+  whatsappNumber: "971547590840",
   operatingHours: "Monday–Saturday, 8:00 AM – 4:00 PM",
   email: "baitclean.uae@gmail.com",
 } as const;
