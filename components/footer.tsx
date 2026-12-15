@@ -95,7 +95,7 @@ export function Footer() {
                     Message on WhatsApp
                   </Link>
                 </li>
-                <li className="text-sm text-background/70">{siteConfig.phoneNumber}</li>
+                <li className="text-sm text-background/70">{siteConfig.phoneDisplayNumber}</li>
                 <li className="text-sm text-background/70">{siteConfig.email}</li>
                 <li className="text-sm text-background/50">
                   {siteConfig.operatingHours}

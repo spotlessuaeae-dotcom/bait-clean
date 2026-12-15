@@ -150,7 +150,7 @@ export default async function Image() {
                 color: "rgba(245, 242, 234, 0.75)",
               }}
             >
-{siteConfig.phoneNumber}
+{siteConfig.phoneDisplayNumber}
             </span>
           </div>
         </div>

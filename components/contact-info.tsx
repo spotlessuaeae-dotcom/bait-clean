@@ -10,7 +10,7 @@ const details = [
   {
     icon: PhoneIcon,
     label: "Phone",
-    value: siteConfig.phoneNumber,
+    value: siteConfig.phoneDisplayNumber,
   },
   {
     icon: MailIcon,
