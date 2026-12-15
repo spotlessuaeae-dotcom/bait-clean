@@ -1,7 +1,7 @@
 import { PhoneIcon } from "lucide-react";
 
 import { WhatsAppIcon } from "@/components/icons";
-import { siteConfig } from "@/lib/site";
+import { siteConfig, whatsappHref } from "@/lib/site";
 
 export function FixedContactFab() {
   return (
@@ -10,14 +10,14 @@ export function FixedContactFab() {
       className="fixed bottom-[calc(1.25rem+env(safe-area-inset-bottom))] right-[calc(1.25rem+env(safe-area-inset-right))] z-50 flex flex-col gap-3"
     >
       <a
-        href="tel:+0547590840"
+        href={`tel:${siteConfig.phoneNumber}`}
         aria-label="Call Bait Clean"
         className="flex size-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_8px_24px_rgba(37,35,31,0.2)] transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       >
         <PhoneIcon className="size-6" aria-hidden="true" />
       </a>
       <a
-        href={`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent("Hi, I'd like a free quote")}`}
+        href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Message Bait Clean on WhatsApp"
